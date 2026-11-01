@@ -1,10 +1,10 @@
-# AMP App Catalog — all supported application templates (auto-generated 2026-10-18)
+# AMP App Catalog — all supported application templates (auto-generated 2026-11-01)
 
-AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy — 245 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
+AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy — 246 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
 
 Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule — always reflects the live catalog, not a stale snapshot.
 
-**Total: 245 app templates.**
+**Total: 246 app templates.**
 
 | Friendly Name | Module | Id |
 |---|---|---|
@@ -99,6 +99,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule �
 | Half-Life 2: Deathmatch | `GenericModule` | `841df43e-8253-4054-ab0e-348e7a588300` |
 | Half-Life Deathmatch: Source | `GenericModule` | `3cad9437-4952-41c4-8a19-951e6e7afa6a` |
 | Half-Life: Opposing Force | `GenericModule` | `6dc4036e-f3eb-4983-8a76-29cc8a0ccfae` |
+| Halo 3 (Project Reclaimer Mod) | `GenericModule` | `c14d68b6-7623-4b7f-baf2-ee54a0737ddc` |
 | HumanitZ | `GenericModule` | `5c3e6051-0fcf-4988-b6da-bde28bce4fb1` |
 | Hurtworld | `GenericModule` | `5e743431-f467-4540-ab6b-983e5f9978e0` |
 | Hytale | `GenericModule` | `36d2e805-a54d-4a40-acc9-c101c720ae05` |

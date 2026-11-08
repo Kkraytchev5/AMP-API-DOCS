@@ -1,10 +1,10 @@
-# AMP App Catalog — all supported application templates (auto-generated 2026-11-01)
+# AMP App Catalog — all supported application templates (auto-generated 2026-11-08)
 
-AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy — 246 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
+AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy — 247 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
 
 Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule — always reflects the live catalog, not a stale snapshot.
 
-**Total: 246 app templates.**
+**Total: 247 app templates.**
 
 | Friendly Name | Module | Id |
 |---|---|---|
@@ -81,6 +81,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule �
 | Enshrouded | `GenericModule` | `473ef3af-bc0b-4555-a42b-9f6393ffd29f` |
 | ET: Legacy | `GenericModule` | `9af43196-9319-480e-b2db-c3c3bd7101eb` |
 | Euro Truck Simulator 2 | `GenericModule` | `47516b74-5a4c-4acf-b68b-e06f5a268d97` |
+| Everlast: Undying Tale | `GenericModule` | `d84f96a2-7b41-4e39-9c25-8306f1d45b8e` |
 | EXFIL | `GenericModule` | `5cbe1ebc-dcc5-4852-8232-7eded2073fac` |
 | Factorio | `GenericModule` | `50882765-e275-413b-91a6-28f0fd821fde` |
 | Farming Simulator 19 | `GenericModule` | `c0014aac-0359-43de-9548-f51b7d8a2737` |

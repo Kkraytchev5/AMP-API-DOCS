@@ -1,10 +1,10 @@
-# AMP App Catalog â€” all supported application templates (auto-generated 2026-11-08)
+# AMP App Catalog â€” all supported application templates (auto-generated 2026-11-15)
 
-AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy â€” 247 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
+AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy â€” 258 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
 
 Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â€” always reflects the live catalog, not a stale snapshot.
 
-**Total: 247 app templates.**
+**Total: 258 app templates.**
 
 | Friendly Name | Module | Id |
 |---|---|---|
@@ -73,6 +73,8 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | DOOM II (Zandronum Mod) | `GenericModule` | `cefb36aa-67d2-44ee-aefc-403b1181eb2c` |
 | Dota 2 | `GenericModule` | `a7fe57f3-ad6f-434b-8889-41caf54edb86` |
 | Dotnet App Runner | `GenericModule` | `412fd058-1289-4f69-9ee3-6923d763c4ac` |
+| Dr. Robotnik's Ring Racers | `GenericModule` | `f8fd2fad-b6e8-465e-b8c1-9d1a41b9fd63` |
+| Draconia | `GenericModule` | `3b36a4f7-1d68-474d-853b-f0724852cdbf` |
 | Dummy Module | `Dummy` | `660c5ac4-795f-4ad5-94ba-4fbeb3c1dee8` |
 | Dune Awakening | `GenericModule` | `8d7e92b1-1f4a-4a26-9c7e-fdc3a04b1ce0` |
 | E.Y.E: Divine Cybermancy | `GenericModule` | `1a94df2a-36b5-4d53-8989-1710945a94ae` |
@@ -101,6 +103,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Half-Life Deathmatch: Source | `GenericModule` | `3cad9437-4952-41c4-8a19-951e6e7afa6a` |
 | Half-Life: Opposing Force | `GenericModule` | `6dc4036e-f3eb-4983-8a76-29cc8a0ccfae` |
 | Halo 3 (Project Reclaimer Mod) | `GenericModule` | `c14d68b6-7623-4b7f-baf2-ee54a0737ddc` |
+| Halo: Custom Edition | `GenericModule` | `572b199b-bb92-40be-9172-f4ea0ca94027` |
 | HumanitZ | `GenericModule` | `5c3e6051-0fcf-4988-b6da-bde28bce4fb1` |
 | Hurtworld | `GenericModule` | `5e743431-f467-4540-ab6b-983e5f9978e0` |
 | Hytale | `GenericModule` | `36d2e805-a54d-4a40-acc9-c101c720ae05` |
@@ -124,15 +127,19 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Minecraft Bedrock | `GenericModule` | `f5e21acb-3c6d-4480-9c92-7395bd0c1cbd` |
 | Minecraft BungeeCord Proxy | `Minecraft` | `d0b27f07-bcef-4b6d-863b-a8ddcc4f8793` |
 | Minecraft Java Edition | `Minecraft` | `6d4005de-ee53-429c-8940-8d2e0f7ae62e` |
+| Minekube Gate Proxy | `GenericModule` | `ba6fd5cc-bf13-4ee6-a927-a5cd3e214367` |
 | Minetest (Legacy) | `GenericModule` | `87ad16e1-30ee-49c4-8916-8e29adeb688f` |
 | Miscreated | `GenericModule` | `a0ee7e94-a28a-4694-9f95-24f7508b91ac` |
 | MongoDB | `GenericModule` | `ac96d196-861c-4c32-9014-62d33e0d3935` |
 | Mordhau | `GenericModule` | `87af5cd3-3521-4eb7-a3e3-fa3cf8203947` |
+| Motor Town: Behind The Wheel | `GenericModule` | `02e9536e-cd68-4a27-ab31-fb81bbcd7ae0` |
 | Mount & Blade II: Bannerlord | `GenericModule` | `88800028-6407-49ad-876a-37fa7f6dc4cf` |
 | Multi Theft Auto: San Andreas | `GenericModule` | `d8cf52eb-32a0-4cca-9b2f-af2d87888fe4` |
+| Mumble | `GenericModule` | `1315f030-1b04-4465-8ecb-ffb96283cfac` |
 | MX Bikes | `GenericModule` | `5303d616-c8e6-4794-9b52-ca1314b770db` |
 | MySQL | `GenericModule` | `28c2dbb4-8fab-47ae-a50f-64f2d2a62469` |
 | Myth of Empires | `GenericModule` | `45783c08-8ad8-4027-b45a-60a48c171d9c` |
+| Natural Selection 2 | `GenericModule` | `bac25fc8-2e97-4edd-8325-5e1247044359` |
 | NEBULOUS: Fleet Command | `GenericModule` | `8b2dba1e-7448-4299-be82-607fe4da7429` |
 | Necesse | `GenericModule` | `8b4b5d2d-c5fe-419f-8106-647a5a236fd0` |
 | Night of the Dead | `GenericModule` | `8bbcc16d-38b6-45bb-a9e4-cc13b6d49b38` |
@@ -151,6 +158,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | OpenStarbound | `GenericModule` | `0370e4cc-b62f-42df-ac54-078e8c754a2e` |
 | OpenTTD | `GenericModule` | `a2993b11-652a-4717-b826-e4916774c309` |
 | Operation: Harsh Doorstop | `GenericModule` | `ae028804-06ef-4924-addf-5a4a2dcbf15f` |
+| Over The Top: WWI | `GenericModule` | `88adebc0-2d35-4569-81b8-abcbc69e2bf5` |
 | Palworld | `GenericModule` | `afacd4b2-eb92-4668-8068-9a9975651f54` |
 | Palworld (Modded) | `GenericModule` | `aa4a646a-f7bd-49ce-9042-ddb0573f0087` |
 | Path of Titans | `GenericModule` | `b7a9a499-80a5-4f04-b781-92c11f72ed9a` |
@@ -172,6 +180,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | RAGE:MP - Grand Theft Auto V Server | `GenericModule` | `bb8773de-7ce7-42fc-a5be-3871e467b2cf` |
 | RedM - Red Dead Redemption 2 Server | `GenericModule` | `5bc891bd-ce22-43f6-a05b-e508079818f0` |
 | Reign Of Kings | `GenericModule` | `e89c7bc6-cff2-414c-8568-f995c0ce07d6` |
+| Renegade X | `GenericModule` | `6e1056fe-9e37-49cf-a1cd-e4a8aaf1a74e` |
 | Renown | `GenericModule` | `3a94e6c8-e0f9-4008-afc8-903c7e372bad` |
 | Rimworld Together - RimWorld Server | `GenericModule` | `c63ac544-9a15-4063-9fd1-3af1ad4ca3fd` |
 | Rising Storm 2: Vietnam | `GenericModule` | `e5c0aab3-7731-42d1-bb89-fa06a2741fc0` |
@@ -189,10 +198,12 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Skyrim Together Reborn | `GenericModule` | `d467f2ce-fc4f-41c5-8b5c-0fe031beea9b` |
 | Smalland: Survive the Wilds | `GenericModule` | `da75c6a6-0791-4734-ac6a-33c43d46f89e` |
 | Soldat | `GenericModule` | `201ba50c-ad18-42d3-9ae8-891c7b5cb831` |
+| Sonic Robo Blast 2 Kart | `GenericModule` | `6981fadf-daa1-4146-b1e8-2b227a2be947` |
 | Sons Of The Forest | `GenericModule` | `da9e2786-d2b8-4c1f-bc9d-b1ec844bd70d` |
 | Soulmask | `GenericModule` | `d9cf5fcb-d4b3-4157-8b18-016b58cdbefe` |
 | Space Engineers | `GenericModule` | `db79e8ff-33aa-41e9-ac5e-0fc7be43118e` |
 | Space Engineers (Torch) | `GenericModule` | `c4d7ecad-c1dd-4b11-86a7-f6f2b9bbd491` |
+| Space Station 14 | `GenericModule` | `45d032f9-5a53-443e-ae6f-3eff8b6c09dc` |
 | Spellmasons | `GenericModule` | `1a088c8c-7fa1-47ce-9a33-003f75905836` |
 | Squad | `GenericModule` | `ddb38381-7434-43e2-8919-3c394b1932b1` |
 | Squad 44 | `GenericModule` | `c006c56b-790a-4813-8ef4-71589516247e` |

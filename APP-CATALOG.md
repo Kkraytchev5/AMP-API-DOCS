@@ -1,10 +1,10 @@
-# AMP App Catalog â€” all supported application templates (auto-generated 2026-11-15)
+# AMP App Catalog â€” all supported application templates (auto-generated 2026-11-22)
 
-AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy â€” 258 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
+AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy â€” 259 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
 
 Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â€” always reflects the live catalog, not a stale snapshot.
 
-**Total: 258 app templates.**
+**Total: 259 app templates.**
 
 | Friendly Name | Module | Id |
 |---|---|---|
@@ -38,7 +38,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Call of Duty: Black Ops II (Plutonium Mod) | `GenericModule` | `33c34501-5f7b-492c-9fb8-b33402471950` |
 | Call of Duty: Modern Warfare 2 (2009) | `GenericModule` | `31ce3972-13ec-40cc-a902-32272363dc3c` |
 | Call of Duty: Modern Warfare 3 (2011 - Plutonium Mod) | `GenericModule` | `a2c8ed86-117d-4f85-a2a1-069e6a75bc69` |
-| Call of Duty: Modern Warfare 3 (2011) | `GenericModule` | `3228d505-03f2-4a5a-88b0-a695cf3caf42` |
+| Call of Duty: Modern Warfare 3 (2011) [Deprecated] | `GenericModule` | `3228d505-03f2-4a5a-88b0-a695cf3caf42` |
 | Call of Duty: World at War (Plutonium Mod) | `GenericModule` | `8fa2eeea-23c6-44e3-a25f-389f036b9518` |
 | Carrier Command 2 | `GenericModule` | `32342459-46ae-444f-95dd-58de5fefcbc1` |
 | Chivalry: Medieval Warfare | `GenericModule` | `32ddc446-605f-44f1-9a9c-e946ff4d2fa9` |
@@ -197,6 +197,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | SinusBot | `GenericModule` | `78e4f069-edb6-4eda-864b-6c447e27dc8a` |
 | Skyrim Together Reborn | `GenericModule` | `d467f2ce-fc4f-41c5-8b5c-0fe031beea9b` |
 | Smalland: Survive the Wilds | `GenericModule` | `da75c6a6-0791-4734-ac6a-33c43d46f89e` |
+| Sniper Elite 4 | `GenericModule` | `99781218-516c-40ff-9f50-0be2338256d3` |
 | Soldat | `GenericModule` | `201ba50c-ad18-42d3-9ae8-891c7b5cb831` |
 | Sonic Robo Blast 2 Kart | `GenericModule` | `6981fadf-daa1-4146-b1e8-2b227a2be947` |
 | Sons Of The Forest | `GenericModule` | `da9e2786-d2b8-4c1f-bc9d-b1ec844bd70d` |
@@ -204,7 +205,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Space Engineers | `GenericModule` | `db79e8ff-33aa-41e9-ac5e-0fc7be43118e` |
 | Space Engineers (Torch) | `GenericModule` | `c4d7ecad-c1dd-4b11-86a7-f6f2b9bbd491` |
 | Space Station 14 | `GenericModule` | `45d032f9-5a53-443e-ae6f-3eff8b6c09dc` |
-| Spellmasons | `GenericModule` | `1a088c8c-7fa1-47ce-9a33-003f75905836` |
+| Spellmasons [Deprecated] | `GenericModule` | `1a088c8c-7fa1-47ce-9a33-003f75905836` |
 | Squad | `GenericModule` | `ddb38381-7434-43e2-8919-3c394b1932b1` |
 | Squad 44 | `GenericModule` | `c006c56b-790a-4813-8ef4-71589516247e` |
 | STAR WARS Jedi Knight - Jedi Academy | `GenericModule` | `15765dd8-56dc-4c3a-a376-3719ed41485f` |
@@ -221,7 +222,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Sven Co-op | `GenericModule` | `f0742555-a94a-437b-a4de-65f7a4646c6b` |
 | Swords 'n Magic and Stuff | `GenericModule` | `f2001731-339a-446e-90ad-f345eaf74bbd` |
 | Synergy | `GenericModule` | `1a2b1d98-04f3-4b5c-b573-d61b3322da9c` |
-| Tarkov (Fika Mod) (Legacy) | `GenericModule` | `f6d61670-52d9-4480-b889-5acba1afb555` |
+| Tarkov (Fika Mod) (Legacy) [Deprecated] | `GenericModule` | `f6d61670-52d9-4480-b889-5acba1afb555` |
 | Tarkov (Fika Mod) 4.0.0+ | `GenericModule` | `ed44da25-4075-4e31-b563-540a1559bf28` |
 | Tarkov (Fika Mod) 4.1.0+ | `GenericModule` | `f27f1374-5fbc-4870-836b-b01e393d6e1e` |
 | Team Fortress 2 | `GenericModule` | `1fe85447-6ec1-46e2-9f8c-2b6b2dda7c6a` |

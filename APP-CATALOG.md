@@ -1,10 +1,10 @@
-# AMP App Catalog — all supported application templates (auto-generated 2026-12-06)
+# AMP App Catalog — all supported application templates (auto-generated 2026-12-13)
 
-AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy — 313 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
+AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy — 316 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
 
 Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule — always reflects the live catalog, not a stale snapshot.
 
-**Total: 313 app templates.**
+**Total: 316 app templates.**
 
 | Friendly Name | Module | Id |
 |---|---|---|
@@ -34,6 +34,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule �
 | BATTALION: Legacy | `GenericModule` | `8de62e9c-909d-43dd-a810-bcd4d5fa4a93` |
 | BeamMP | `GenericModule` | `2cab46a3-651b-49be-bbd1-51a5d098924a` |
 | Beasts of Bermuda | `GenericModule` | `e79b39ca-9383-4713-9333-7f78960c4a19` |
+| Bellwright | `GenericModule` | `673317cd-87bb-4e3a-a857-f8e77ae29991` |
 | Big Ambitions (Going Public server) | `GenericModule` | `6b0c6a3e-9d1f-4a5e-8c2b-2f6d1e7a4b90` |
 | Black Mesa | `GenericModule` | `9e92924b-0032-4e70-b19a-7636731567de` |
 | Blackwake | `GenericModule` | `2d46f35d-6703-4ef9-8240-c9d45bd42dbd` |
@@ -303,6 +304,8 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule �
 | Unreal Tournament 2004 | `GenericModule` | `1d67b152-c82c-4271-94a9-ce7ead121d2f` |
 | Unreal Tournament 99 | `GenericModule` | `047a26bb-498f-4aef-9384-766e0b469388` |
 | Unturned | `GenericModule` | `1f00f476-2adf-4a4f-a748-846c40fa4f31` |
+| Uptime Kuma 1 | `GenericModule` | `73250188-786e-4547-9a1b-bcf5032fdd0d` |
+| Uptime Kuma 2 | `GenericModule` | `9e06935c-616e-4b07-a209-3e38fee9dcab` |
 | Urban Terror | `GenericModule` | `7bd541dc-7f95-49e7-8c54-66b17727e45a` |
 | V Rising | `GenericModule` | `0ff28908-3b0b-4cd4-b9bd-0d468d676032` |
 | Valheim | `GenericModule` | `1b7a66b4-6a89-47e3-9d18-5afa37a4634e` |

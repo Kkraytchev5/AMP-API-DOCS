@@ -1,16 +1,18 @@
-# AMP App Catalog â€” all supported application templates (auto-generated 2026-12-13)
+# AMP App Catalog â€” all supported application templates (auto-generated 2026-12-20)
 
-AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy â€” 316 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
+AMP's `ADSModule.GetSupportedApplications` call returns every app template the panel knows how to deploy â€” 332 entries as of this commit. Each entry's `Id` is the stable per-app template identifier: pass it as the `AppConfigId` provisioning setting when calling `ADSModule.CreateInstance` (see PALWORLD-EXAMPLE.md for a full worked example), and it reappears as `DeploymentArgs["<ModuleName>.Meta.AppConfigId"]` on any instance already deployed from this template.
 
 Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â€” always reflects the live catalog, not a stale snapshot.
 
-**Total: 316 app templates.**
+**Total: 332 app templates.**
 
 | Friendly Name | Module | Id |
 |---|---|---|
 | Abiotic Factor | `GenericModule` | `2cd58de5-88a4-49f8-a71a-b09d08d1fd5e` |
 | Alchemy Factory | `GenericModule` | `1abd95d4-bd7e-43b2-a0ca-2e94d00529ef` |
 | Alien Swarm | `GenericModule` | `a2f07fb0-4284-48c3-aed5-33783d16548c` |
+| Alien Swarm: Reactive Drop | `GenericModule` | `25acbd1f-66d9-4c22-9c80-eeec416e8a24` |
+| Aloft | `GenericModule` | `426a1e03-da22-401c-9f57-302d5c0e8e71` |
 | American Truck Simulator | `GenericModule` | `00732a94-88f5-43b8-b211-458ccb83062e` |
 | ANEURISM IV | `GenericModule` | `0be856ec-0190-4186-92e1-7f0d20504662` |
 | Archean | `GenericModule` | `d10ddf53-3b4b-496f-9e85-1f6d079c5021` |
@@ -114,10 +116,13 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | FOUNDRY | `GenericModule` | `56105756-01a5-4658-b9c7-643ffedc4766` |
 | Foundry Virtual Tabletop | `GenericModule` | `4a86aad1-8b35-4744-9a5e-5dd65f976329` |
 | Frozen Flame | `GenericModule` | `4e7c416b-858c-4dc5-a329-5bdb57779e42` |
+| Garage | `GenericModule` | `816b995d-e51f-411d-8967-c0f3fb7819d2` |
 | Garry's Mod | `GenericModule` | `3d7b363b-888e-4807-bd0c-93f03ceb8fde` |
 | Garry's Mod (64 Bit) | `GenericModule` | `d148de8d-77b6-4087-a8fb-080cd5a9667a` |
 | Geyser | `GenericModule` | `54b81b0a-ad03-4cc2-afa1-703c73f15456` |
 | Go App Runner | `GenericModule` | `9c3e35e6-22cc-4b1e-9696-098613974f45` |
+| Grafana | `GenericModule` | `14ae0dd1-b5ae-461d-8e7a-cad5ed22da94` |
+| Grafana Loki | `GenericModule` | `8e3c1a57-2f4b-4d6e-a9c0-5b7d2e4f1c93` |
 | Ground Branch | `GenericModule` | `58804602-3a83-43c4-a05b-815e61c6cbf4` |
 | Half-Life | `GenericModule` | `c02078b4-82bc-458d-9cb0-b6972dcdedbd` |
 | Half-Life 2: Deathmatch | `GenericModule` | `841df43e-8253-4054-ab0e-348e7a588300` |
@@ -136,6 +141,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Java App Runner | `GenericModule` | `521c9ad3-f8cd-40b2-9026-9122f9490406` |
 | Just Cause 3 Multiplayer Mod | `GenericModule` | `6d39cdca-d89e-4f8f-9069-eb10edb408cd` |
 | Kaboom! | `GenericModule` | `73ffb6d5-50e1-4c59-bce1-4469c9814544` |
+| Kerbal Space Program (Luna Multiplayer) | `GenericModule` | `a77db525-3c28-44f5-85d1-e9bb36872fa0` |
 | Killing Floor | `GenericModule` | `e9faea21-5663-42bc-9f6d-0f7dfdf1befa` |
 | Killing Floor 2 | `GenericModule` | `75f76d07-e6a2-4b45-868a-8fc7e9bea137` |
 | KissMP (BeamNG.drive) | `GenericModule` | `a07ab2f0-bd69-4c35-b34f-9e83ae72d677` |
@@ -208,6 +214,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Pre-Fortress 2 | `GenericModule` | `4eb7bcbb-4804-4338-a490-872d8fb00cb9` |
 | Project 5: Sightseer | `GenericModule` | `c032ed6f-3f44-43e7-b091-b91899588836` |
 | Project Zomboid | `GenericModule` | `c2b4163c-cf2a-4d67-b6bb-5fee166b4d33` |
+| Prometheus | `GenericModule` | `4b6f2e1c-8d7a-4f3e-9c52-1a9e7d3b6f80` |
 | Puck | `GenericModule` | `f0b1a8cd-da69-4907-a844-a191d7587e21` |
 | Pumpkin | `GenericModule` | `c7ab5772-934a-4f9b-a822-1776f4817815` |
 | Python App Runner | `GenericModule` | `c4cb3198-7b63-469d-959f-17a965d061ac` |
@@ -221,6 +228,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Reign Of Kings | `GenericModule` | `e89c7bc6-cff2-414c-8568-f995c0ce07d6` |
 | Renegade X | `GenericModule` | `6e1056fe-9e37-49cf-a1cd-e4a8aaf1a74e` |
 | Renown | `GenericModule` | `3a94e6c8-e0f9-4008-afc8-903c7e372bad` |
+| Resonite | `GenericModule` | `72469f8a-bfa3-4750-b908-b1fd09281636` |
 | Ricochet | `GenericModule` | `119e8001-dd74-45bd-bd52-9a786148ad89` |
 | Rimworld Together - RimWorld Server | `GenericModule` | `c63ac544-9a15-4063-9fd1-3af1ad4ca3fd` |
 | Rising Storm 2: Vietnam | `GenericModule` | `e5c0aab3-7731-42d1-bb89-fa06a2741fc0` |
@@ -230,12 +238,16 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Running With Rifles | `GenericModule` | `7b73bea2-517c-4463-974e-1960d80c37f7` |
 | Rust | `Rust` | `ee3e0d6d-1425-4463-8ff6-51557d58af28` |
 | RustDesk Server | `GenericModule` | `1cee00c6-0730-4123-9fac-d9b4f68e39bc` |
+| RustFS | `GenericModule` | `4d1f8b2e-7a63-4c95-b0e8-2f6a9c1d5e37` |
+| s&box | `GenericModule` | `d2a08605-49ed-405b-9683-b5afaf8f89ca` |
+| Saleblazers | `GenericModule` | `e1e95d47-9fe2-460f-ad79-e200201b681e` |
 | San Andreas Multiplayer | `GenericModule` | `c85544d6-8e56-44c7-bf23-00a9fcdaa19f` |
 | Sapiens | `GenericModule` | `96a4d023-a381-424b-8cfc-404d932be4ff` |
 | Satisfactory | `GenericModule` | `c9eabe8e-5219-4c16-8692-14740d5f8e92` |
 | SCP: Secret Laboratory | `GenericModule` | `d26e2770-d31f-4cb6-8ca5-c5031c091fe4` |
 | Screeps | `GenericModule` | `e247e2c4-e095-4b3f-9544-234a1421af5a` |
 | SCUM | `GenericModule` | `721f4476-0b57-4765-9f36-21cbae019e46` |
+| SeaweedFS | `GenericModule` | `9e3c7a51-2f4b-4d86-a1c0-5b7e2d9f3a64` |
 | Seven Days To Die | `GenericModule` | `d2bef27b-ca22-4528-bc94-29fe3825b4a1` |
 | Ships At Sea | `GenericModule` | `b2d34b5c-08a8-4649-b115-ff086fec3ebe` |
 | Silica | `GenericModule` | `f8b69911-19f6-4dad-9f92-0064f7d9cfc6` |
@@ -269,6 +281,7 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Subnautica (Nitrox Mod) | `GenericModule` | `4fc619ca-1562-43ff-9c06-1e547d019423` |
 | Subsistence | `GenericModule` | `5eb09982-8804-4e9c-bc81-79338b5308bb` |
 | Sunkenland | `GenericModule` | `ecfcaabc-f77c-4c10-a386-7aad24271417` |
+| SuperTuxKart | `GenericModule` | `4c0e6f43-4b0f-4f43-9a52-7e3f2b1d5a61` |
 | Survive the Nights | `GenericModule` | `78124ad2-6f21-4533-ae11-783d93aabfd5` |
 | Sven Co-op | `GenericModule` | `f0742555-a94a-437b-a4de-65f7a4646c6b` |
 | Swords 'n Magic and Stuff | `GenericModule` | `f2001731-339a-446e-90ad-f345eaf74bbd` |
@@ -292,11 +305,13 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | The Isle (EVRIMA) | `GenericModule` | `f92c4ed8-de69-4a2d-a558-087b91cf2572` |
 | The Isle (Legacy) | `GenericModule` | `fd6456b1-c0a8-429a-b0ab-e6d03c46aff8` |
 | The Lord of the Rings: Return to Moria | `GenericModule` | `057d8d45-4ba2-49ef-a555-c9e506cf3ca6` |
+| The Riftbreaker | `GenericModule` | `5c6c3d03-e7fa-4e7e-a9b2-fe6d2f2c9c78` |
 | The Ship: Murder Party | `GenericModule` | `fc41111a-b73c-4186-b2ff-5b591afaf5d9` |
 | Titanfall 2 (Northstar) | `GenericModule` | `7fbe40b3-2c28-45c6-aa97-be2673fc3a1b` |
 | tModLoader (Legacy) | `GenericModule` | `fd699a6e-30db-446c-9879-3c36474c5f84` |
 | tModLoader 1.4+ | `GenericModule` | `fdc54950-3d99-4343-9bb7-a0f2051e1092` |
 | Tower Unite | `GenericModule` | `c3417ee8-328b-4bc7-9a50-44c3cc12fb89` |
+| TS3 Manager | `GenericModule` | `2f6c1a8e-5b0d-4c3e-9a71-d4e8b2c6f913` |
 | TS3MusicBot | `GenericModule` | `01a4e014-e4d4-4a58-a4a2-b71beff2824f` |
 | TShock - Terraria Server | `GenericModule` | `ffc05d27-8104-4235-81ec-4120cf254c17` |
 | Turbo Sliders Unlimited | `GenericModule` | `b0cd5dba-437c-4d06-9bcf-2409559641d2` |
@@ -322,5 +337,6 @@ Regenerated automatically by `.github/workflows/update-spec.yml` on a schedule â
 | Wreckfest 2 | `GenericModule` | `17f9ff01-e66e-4562-ae32-911bc011373f` |
 | Wurm Unlimited | `GenericModule` | `09442f29-bba9-40fe-bae8-332c8ea631b2` |
 | Xonotic | `GenericModule` | `02440481-2c3d-4098-8c5f-8690bd62c442` |
+| yarr | `GenericModule` | `11eb929f-24e4-4298-87a8-d15a4733429f` |
 | Zombie Panic! | `GenericModule` | `b47e3b1b-d7e8-4ec2-8b52-0268cbaffcc6` |
 | Zombie Panic! Source | `GenericModule` | `5f2f5cb2-0e21-4a9c-963e-51b4eb379add` |
